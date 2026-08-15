@@ -1,0 +1,197 @@
+:root {
+    --bg: #eef3ff;
+    --surface: #ffffff;
+    --surface-soft: #f6f8ff;
+    --line: #d8e1f2;
+    --text: #121b2b;
+    --muted: #5f6f8f;
+    --primary: #1f6fff;
+    --primary-dark: #1056d1;
+    --success: #168a47;
+    --warning: #ab6a11;
+    --radius: 14px;
+    --shadow-sm: 0 8px 24px rgba(9, 25, 60, 0.08);
+    --shadow-lg: 0 16px 40px rgba(9, 25, 60, 0.14);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background:
+        radial-gradient(circle at 10% -5%, rgba(31, 111, 255, 0.16), transparent 35%),
+        radial-gradient(circle at 105% 5%, rgba(11, 77, 194, 0.18), transparent 32%),
+        var(--bg);
+    color: var(--text);
+    font-family: "DM Sans", "Segoe UI", Tahoma, Arial, sans-serif;
+    min-height: 100vh;
+}
+
+.navbar {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    background: linear-gradient(135deg, #0b2d74, #124db8) !important;
+    box-shadow: 0 8px 22px rgba(9, 31, 80, 0.22);
+}
+
+.navbar-brand {
+    font-size: 1.22rem;
+    font-weight: 800;
+    letter-spacing: 0.2px;
+    color: #ffffff !important;
+}
+
+.navbar-nav .nav-link {
+    color: rgba(233, 242, 255, 0.9) !important;
+    border-radius: 999px;
+    padding: 0.44rem 0.78rem !important;
+    font-weight: 600;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.navbar-nav .nav-link.active,
+.navbar-nav .nav-link:hover {
+    color: #ffffff !important;
+    background: rgba(255, 255, 255, 0.16);
+}
+
+.card,
+.section-box,
+.team-card {
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: var(--surface);
+    box-shadow: var(--shadow-sm);
+}
+
+.card-header {
+    background: var(--surface);
+    border-bottom: 1px solid var(--line);
+    border-radius: var(--radius) var(--radius) 0 0 !important;
+    padding: 0.9rem 1rem;
+}
+
+.card:hover,
+.teammate-card:hover,
+.team-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-lg);
+}
+
+.btn {
+    border-radius: 10px;
+    font-weight: 700;
+    letter-spacing: 0.15px;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, var(--primary), #3078ff);
+    border-color: var(--primary);
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, #1462f0, var(--primary-dark));
+    border-color: var(--primary-dark);
+}
+
+.btn-outline-primary {
+    border-color: #9fbcf5;
+    color: var(--primary-dark);
+}
+
+.btn-outline-primary:hover {
+    background: #ebf2ff;
+    color: var(--primary-dark);
+    border-color: #8baef2;
+}
+
+.btn-outline-secondary {
+    border-color: #bdc9de;
+    color: #4f5f7d;
+}
+
+.badge {
+    border-radius: 999px;
+    padding: 0.4rem 0.62rem;
+    font-size: 0.71rem;
+    letter-spacing: 0.2px;
+}
+
+.alert {
+    border-radius: 12px;
+    border: 1px solid transparent;
+}
+
+.form-control,
+.form-select {
+    border-radius: 10px;
+    border: 1px solid #c9d5ea;
+    padding: 0.62rem 0.78rem;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #78a2ef;
+    box-shadow: 0 0 0 3px rgba(31, 111, 255, 0.14);
+}
+
+.section-box {
+    padding: 1rem;
+    margin-bottom: 1rem;
+}
+
+.item-row {
+    border: 1px solid #e1e8f6;
+    border-radius: 12px;
+    background: var(--surface-soft);
+    padding: 0.75rem;
+    margin-bottom: 0.7rem;
+}
+
+.skill-tag {
+    display: inline-block;
+    background: #ebf2ff;
+    color: #2f5ec0;
+    border: 1px solid #c8dafb;
+    padding: 0.2rem 0.55rem;
+    border-radius: 999px;
+    font-size: 0.76rem;
+    margin: 2px;
+}
+
+.profile-pic-circle {
+    width: 80px;
+    height: 80px;
+    color: #fff;
+    font-size: 2rem;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #2e72f4, #4e53f5);
+}
+
+.pro-badge {
+    background: #fee9a8;
+    color: #674a09;
+    padding: 0.13rem 0.45rem;
+    border-radius: 9px;
+    font-size: 0.7rem;
+    font-weight: 700;
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding-left: 14px;
+        padding-right: 14px;
+    }
+
+    .navbar-brand {
+        font-size: 1.08rem;
+    }
+
+    .card-body,
+    .section-box {
+        padding: 0.9rem !important;
+    }
+}

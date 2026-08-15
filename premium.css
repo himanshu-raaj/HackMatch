@@ -1,0 +1,73 @@
+/* Global Premium Overrides */
+:root {
+  --premium-primary: #1ea896;
+  --premium-primary-dark: #137f72;
+  --premium-accent: #ffb703;
+}
+
+body {
+  text-rendering: geometricPrecision;
+}
+
+.navbar, .nav {
+  backdrop-filter: blur(8px);
+}
+
+.card, .section-box, .team-card, .section-card {
+  border-radius: 14px !important;
+}
+
+.btn, button {
+  border-radius: 10px !important;
+}
+
+/* tables */
+table th {
+  letter-spacing: 0.4px;
+}
+
+table tr {
+  transition: background-color .15s ease;
+}
+
+/* Admin look unification */
+.sidebar {
+  background: linear-gradient(180deg, #0a1628 0%, #0e1f38 100%) !important;
+}
+
+.sidebar-brand {
+  font-family: "Space Grotesk", "Plus Jakarta Sans", sans-serif !important;
+}
+
+.nav-item.active {
+  box-shadow: inset 2px 0 0 var(--premium-primary);
+}
+
+.topbar h4, .section-header h6, h1, h2, h3 {
+  font-family: "Space Grotesk", "Plus Jakarta Sans", sans-serif;
+}
+
+.filter-bar input,
+.filter-bar select,
+.form-control,
+.form-select,
+input,
+textarea,
+select {
+  border-radius: 10px !important;
+}
+
+.btn-primary,
+.filter-bar button,
+.btn-create,
+.btn-save {
+  background: linear-gradient(135deg, #1fb8a5, var(--premium-primary)) !important;
+  border-color: var(--premium-primary) !important;
+}
+
+.btn-primary:hover,
+.filter-bar button:hover,
+.btn-create:hover,
+.btn-save:hover {
+  background: linear-gradient(135deg, var(--premium-primary-dark), var(--premium-primary)) !important;
+}
